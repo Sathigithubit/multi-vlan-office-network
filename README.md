@@ -10,6 +10,7 @@ HR, Sales and IT are separated into VLANs across two switches. An 802.1Q trunk c
 
 ## Traffic flow
 ![Inter-VLAN flow](images/inter-vlan-flow.png)
+(https://ipcisco.com/wp-content/uploads/VLAN/Router-On-Stick-ipcisco.jpg)
 
 ## Addressing
 | VLAN | Name | Subnet | Gateway | Switch ports |
