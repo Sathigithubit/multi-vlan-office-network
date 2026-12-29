@@ -1,4 +1,4 @@
-  # Multi-VLAN Office Network
+# Multi-VLAN Office Network
 
 A small office network in Cisco Packet Tracer that puts each department in its own VLAN, with inter-VLAN routing and automatic IP addressing.
 
@@ -42,3 +42,5 @@ VLANs separate broadcast domains, but the router still lets departments reach ea
 ## Author
 Ommi Satish
 
+## License
+MIT
